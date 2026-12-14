@@ -1,4 +1,4 @@
-# Weekly Sector Rotation Commentary: 2026-12-07
+# Weekly Sector Rotation Commentary: 2026-12-14
 
 **⚠️ Not financial advice.** This commentary is auto-generated each week by Anthropic's Claude (an AI model). Brian Beals is not a registered investment advisor, and Anthropic's Claude is not licensed to provide personalized financial advice. The screener is a research and methodology demo, not a recommendation system. Past performance does not predict future results. Do your own research before making any investment decisions.
 
@@ -8,23 +8,23 @@
 
 ## What the screen said this week
 
-The screen classified the current environment as mid-cycle. That reading comes from industrial production (INDPRO) growing +1.7% year over year, which sits inside the 0.0% to 4.0% band the rule set treats as steady expansion, paired with a positive yield curve of +0.22. In plain terms, the macro inputs point to ongoing growth without the extremes that would flag early recovery or late-cycle stress.
+The screen classifies the current environment as **mid-cycle**. The reasoning comes from two macro inputs: industrial production (INDPRO) growing at +1.7% year over year, which sits inside the 0.0% to 4.0% band the rule set treats as steady expansion, and a yield curve reading of +0.15 (a modestly positive spread between longer and shorter term rates). Together these place the model in a "steady expansion" bucket rather than early recovery or late-cycle.
 
-Two sectors cleared the Buy threshold of 65 this week. Communications (XLC) topped the composite at 78.9, driven by a maximum cycle-fit score of 100 and strong relative strength of 75.1 (relative strength, or RS, measures recent price performance versus peers). Technology (XLK) followed at 72.2, also carrying a perfect cycle-fit score, though its RS of 48.7 and three-month relative return of -8.80% were notably softer. These Buy labels are outputs of this rule set, not recommendations. Everything else landed in Hold territory between roughly 48 and 61.
+Two sectors cleared the Buy threshold of 65 this week. **Communications (XLC)** topped the table at 83.8, carried by a maxed-out cycle fit of 100 and strong relative strength of 83.6, meaning its recent price trend ranked near the top of the group. **Technology (XLK)** followed at 71.7, also with a cycle fit of 100 but noticeably weaker relative strength (47.2) and a negative three-month return of -8.13%, so its score leans heavily on cycle alignment rather than price momentum. Everything else landed in Hold territory.
 
-No sectors triggered a Watch flag this week (which requires cycle fit of at least 80 alongside RS below 45), and nothing crossed the Avoid line at 40 or below. The lowest composites were Healthcare (48.5) and Consumer Staples (48.9), both held back by weaker cycle-fit scores of 35.
+No sectors triggered a **Watch** flag (cycle fit at or above 80 while relative strength stays under 45), and nothing fell to the Avoid line of 40 or below. The bottom of the table, Utilities at 43.9, remained a Hold.
 
 ## Things worth noticing
 
-There is a visible split between what the cycle model favors and what price action is doing. Technology earns a top cycle-fit score yet shows the weakest three-month relative return in the table at -8.80%. Communications carries both high cycle fit and high RS, so its two inputs agree, which is part of why it sits well above the Buy line.
+There is a visible split between cycle fit and price action in the lower half. **Staples (XLP)** and **Healthcare (XLV)** posted the strongest three-month returns in the group (+13.53% and +14.47%) and respectable relative strength, yet their composites sit near the bottom because the mid-cycle classification assigns them a cycle fit of just 35. The rule set is effectively discounting their recent strength based on phase.
 
-Several Hold-rated sectors show strong recent momentum that the composite partly discounts because cycle fit sits at 35 to 50. Consumer Staples (+15.46% rs3m) and Healthcare (+13.77% rs3m) lead on three-month relative return, yet their lower cycle-fit scores keep their composites near the bottom. That is the weighting at work, not a judgment about the sectors.
+XLK is the mirror image: full cycle credit but soft and negative recent price behavior. XLC's seasonality score is marked **(thin sample)**, a reminder that its seasonal component rests on limited historical weeks and should be weighted cautiously.
 
-One data-quality note: XLC's seasonality score (50.6) is flagged as a thin sample, meaning fewer historical observations feed that number, so it deserves less weight than scores built on richer history.
+One context note on signal quality: across 1151 Buy calls, forward excess return over SPY was +0.02%, essentially flat, with the Buy sector beating SPY 51% of the time. The edge in this sample is slim.
 
 ## Methodology reminder
 
-The composite is the weighted sum named above: seasonality 25%, cycle fit 40%, relative strength 35%. Lookahead bias in the backtest is controlled using FRED ALFRED vintages, meaning each week only uses macro data as it was actually reported at that time. The backtest result since May 2011 is a property of this specific rule set, not a forecast of future performance.
+The composite is a weighted sum of Seasonality (25%), Cycle Fit (40%), and Relative Strength (35%). Lookahead bias in the backtest is controlled using FRED ALFRED vintages, so the model only sees macro data as it was actually reported at each point in time. The backtest result of +685.22% since May 2011 is a property of this specific rule set, not a forecast of future returns.
 
 ---
 
